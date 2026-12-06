@@ -1,6 +1,6 @@
 # LOAF BREAKER's build settings (fm1-base's tools/build.py: ./build.sh). LOAF BREAKER is FLEXOR's fork of CHOPPAH
 # (Laurens Profittlich, https://github.com/profikid/fm1-break-choppah): its own name, files and identity, CHOPPAH credited
-name = "LOAF-BREAKER"          # the build's files: loaf-breaker.fwsc, loaf-breaker-X.Y.fwsc, loaf-breaker_host (CHOPPAH's: choppah)
+name = "NyxOverBreaker"        # the build's files: nyxoverbreaker.fwsc, nyxoverbreaker-X.Y.fwsc, nyxoverbreaker_host (CHOPPAH's: choppah)
 id_prefix = "FM-1_2623"        # package identity, its own (CHOPPAH's: FM-1_86): dev FM-1_262300, releases FM-1_2623XXYYZZ;
                                # free on the Firmware Hub's catalogue, 9 Nov 2026 (no identity there starts 2623)
 usb_manufacturer = "LOAF BREAKER"
@@ -33,10 +33,10 @@ ir_pass = "../tools/size_pass.py"   # LOAF BREAKER (5 Dec 2026): the UI's functi
                                # their callers (app_frame's frame smaller, its code too): ~2.3 KB of flash
 boot_pack = true               # the start-up's RAM images stored LZMA-packed: smaller
 # the site (tools/make_site.py)
-title = "LOAF BREAKER"         # the name people see (firmware.json; the site: tools/site_style.py)
+title = "NyxOverBreaker"         # the name people see (firmware.json; the site: tools/site_style.py)
 install_app = "site/install_app.js"   # confetti when the install is done
 tagline = "A hardcore and breakcore break chopper for the FM-1"
-repo = "https://github.com/FLEXOR-R/loaf-breaker"   # LOAF BREAKER (CHOPPAH: https://github.com/profikid/fm1-break-choppah)
+repo = "https://github.com/nyxover/loaf-breaker"   # NYXOVER BREAKER: the fork's own (FLEXOR's: https://github.com/FLEXOR-R/loaf-breaker)
 licence = "MPL-2.0"
 credits = "Built on CHOPPAH by Laurens Profittlich, on fm1-base and felucca-bsp, from Felucca by Leo Kuroshita (Hügelton Instruments)."
 # firmware.json (required by fm1-base for a --release build: the releases of loaf.yml)

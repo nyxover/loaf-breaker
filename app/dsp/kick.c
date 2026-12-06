@@ -8,9 +8,9 @@
 
 const char *const KICK_LAYER_NAME[KICK_LAYERS] = {"SUB", "PUNCH", "GRIT", "CLICK"};
 const char *const KICK_FX_NAME[KICK_FX] = {"OFF", "DRIVE", "CRUNCH", "FILTER", "RING MOD"};
-const char *const KICK_PRESET_NAME[KICK_PRESETS] = {"909", "TECHNO", "E-HOUSE", "ROTTERDAM", "ELECTRO", "DISTORTO",
-                                                     "TERROR", "SPINE", "909 DRIVE", "GABBER", "FRENCH",
-                                                     "CHIPTUNE"};
+const char *const KICK_PRESET_NAME[KICK_PRESETS] = {"909", "TECHNO", "E-HOUSE (NYX)", "ROTTERDAM", "ELECTRO (NYX)", "DISTORTO",
+                                                     "TERROR", "SPINE", "909 DRIVE", "GABBER", "FRENCH (NYX)",
+                                                     "CHIPTUNE (NYX)"};
 /* (0.9.39, FLEXOR: PRESET's round, K1 / OUT K4; DISTORTO out of it, its place kept for the kicks saved from it) */
 const uint8_t KICK_PRESET_ORD[KICK_PRESETS_ON] = {0u, 8u, 1u, 2u, 3u, 4u, 6u, 7u, 9u, 10u, 11u};
 
