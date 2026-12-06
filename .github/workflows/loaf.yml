@@ -132,7 +132,7 @@ jobs:
           PYTHON: /usr/bin/python3
         run: |
           ./build.sh --release "$PKG" | tee build.log
-          mv "app/build/loaf-breaker-$PKG.fwsc" "app/build/loaf-breaker-$VERSION.fwsc"
+          mv "app/build/nyxoverbreaker-$PKG.fwsc" "app/build/nyxoverbreaker-$VERSION.fwsc"
           { echo '```'; grep -i -E 'image|flash|bank|slot' build.log | tail -15; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Size report   # (LOAF BREAKER: what takes the room, tools/size_report.py; its failing stops nothing)
@@ -145,8 +145,8 @@ jobs:
           "$OD" -t "$ELF" > app/build/symbols.txt
           IMG="$(grep -o 'ok    image [0-9]* B' build.log | grep -o '[0-9][0-9]*' | head -1)"
           /usr/bin/python3 tools/size_report.py app/build/sections.txt app/build/symbols.txt $IMG \
-            | tee "app/build/loaf-breaker-size-$VERSION.txt"
-          { echo '```'; head -60 "app/build/loaf-breaker-size-$VERSION.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            | tee "app/build/nyxoverbreaker-size-$VERSION.txt"
+          { echo '```'; head -60 "app/build/nyxoverbreaker-size-$VERSION.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Screens from the host simulator   # (a scenario failing fails the run: no release of a build that crashes)
         env:
@@ -165,7 +165,7 @@ jobs:
             && /usr/bin/python3 -c 'import sys; from PIL import Image; [Image.open(f"screens/{n}.ppm").save(f"screens/{n}.png") for n in ("ldr_wait", "ldr_0", "ldr_50", "ldr_lost", "ldr_100", "ldr_done")]' \
             && rm -f screens/*.ppm || bad="$bad loader"
           ls screens
-          (cd screens && zip -q -r "../app/build/loaf-breaker-screens-$VERSION.zip" .)
+          (cd screens && zip -q -r "../app/build/nyxoverbreaker-screens-$VERSION.zip" .)
           [ -z "$bad" ] || { echo "::error::scenarios failed:$bad"; exit 1; }
 
       - name: Your break (the custom break over SysEx; the site's page makes it as prep_breaks.py)   # (0.9.32, CHOPPAH 1.4's)
@@ -191,11 +191,11 @@ jobs:
         run: |
           sh tools/site_shots.sh || echo "::warning::site_shots: a screenshot missing, the committed one kept"
           ./build.sh --web --release "$PKG"
-          cp "app/build/loaf-breaker-$VERSION.fwsc" "app/build/loaf-breaker-$PKG.fwsc"   # (make_site's name for it)
-          /usr/bin/python3 base/tools/make_site.py app "app/build/loaf-breaker-$PKG.fwsc" "$VERSION" site
+          cp "app/build/nyxoverbreaker-$VERSION.fwsc" "app/build/nyxoverbreaker-$PKG.fwsc"   # (make_site's name for it)
+          /usr/bin/python3 base/tools/make_site.py app "app/build/nyxoverbreaker-$PKG.fwsc" "$VERSION" site
           /usr/bin/python3 tools/site_style.py site
           # (public since 0.261, FLEXOR: the firmware on the site open, no install code)
-          (cd site && zip -q -r "../app/build/loaf-breaker-site-$VERSION.zip" .)
+          (cd site && zip -q -r "../app/build/nyxoverbreaker-site-$VERSION.zip" .)
 
       - uses: actions/upload-pages-artifact@v3
         if: env.TEST != '1'
@@ -241,7 +241,7 @@ jobs:
           gh release create "$TAG" --draft --target "$GITHUB_SHA" \
             --title "$TITLE ($VERSION)" \
             --notes "$NOTES" \
-            "app/build/loaf-breaker-$VERSION.fwsc"
+            "app/build/nyxoverbreaker-$VERSION.fwsc"
 
       - name: Release notes (docs/NEXT.md, what changed since the last release, then the install words)
         if: env.TEST != '1' && env.SITE != '1'
@@ -262,10 +262,10 @@ jobs:
           generate_release_notes: true
           make_latest: true
           files: |
-            app/build/loaf-breaker-${{ env.VERSION }}.fwsc
-            app/build/loaf-breaker-screens-${{ env.VERSION }}.zip
-            app/build/loaf-breaker-site-${{ env.VERSION }}.zip
-            app/build/loaf-breaker-size-${{ env.VERSION }}.txt
+            app/build/nyxoverbreaker-${{ env.VERSION }}.fwsc
+            app/build/nyxoverbreaker-screens-${{ env.VERSION }}.zip
+            app/build/nyxoverbreaker-site-${{ env.VERSION }}.zip
+            app/build/nyxoverbreaker-size-${{ env.VERSION }}.txt
 
   # The site on GitHub Pages, once Pages is on for the repository (Settings → Pages → Source: GitHub Actions). Until
   # then this job fails on its own and the release above stands.
