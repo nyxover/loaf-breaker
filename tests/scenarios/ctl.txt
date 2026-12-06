@@ -2,7 +2,7 @@
 # actionnées visibles ... sur la machine (rétroéclairage)"): CONTROLLER. The VST's CC 127 1 on channel 16 turns it on
 # (answered CC 127 1); keys, buttons, encoders go out on channel 16 and do nothing here; the VST's notes light the
 # keys; CC 127 0 ends it, and so do 3 s without a word.
-#   app/build/host/loaf-breaker_host tests/scenarios/ctl.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/ctl.txt app/build/scenarios
 wait 4200
 expect ctl 0
 midi BF 7F 01

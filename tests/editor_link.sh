@@ -82,7 +82,7 @@ echo "expect page 0"
 echo "sysex_log off"
 } > "$O/editor.txt"
 rm -f "$O/out.syx"
-app/build/host/loaf-breaker_host "$O/editor.txt" app/build/scenarios > "$O/run.log" 2>&1 || { grep -E "FAIL|host:" "$O/run.log"; exit 1; }
+app/build/host/nyxoverbreaker_host "$O/editor.txt" app/build/scenarios > "$O/run.log" 2>&1 || { grep -E "FAIL|host:" "$O/run.log"; exit 1; }
 python3 - "$O/out.syx" <<'P'
 import sys
 raw = open(sys.argv[1], "rb").read()

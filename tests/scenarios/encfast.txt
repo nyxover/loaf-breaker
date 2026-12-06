@@ -2,7 +2,7 @@
 # inputs des potards ne sont pas pris"): every detent its own step, however fast it is turned: SELECT, ALGORITHM and
 # PRESETS (the tabs, the parts, the lists) used the turn's sign alone, so detents that came in while a page drew were
 # one. Here several detents land between two passes (1 ms apart).
-#   app/build/host/loaf-breaker_host tests/scenarios/encfast.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/encfast.txt app/build/scenarios
 wait 4200
 tap EDIT
 wait 300

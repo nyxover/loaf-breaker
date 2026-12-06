@@ -2,7 +2,7 @@
 # nommera full (il s'appellera full mais sans le break)"): FULL the drums alone, never the break's rows (BAR and STEP
 # edit those), in the drums' colours, two lines between two drums (the upper one's colour, the lower one's);
 # ALGORITHM every drum lane, top to bottom, round; GROOVE K1 SWING, K2 FOLLOW (BREAK ROWS gone with the break's rows).
-#   app/build/host/loaf-breaker_host tests/scenarios/brkview.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/brkview.txt app/build/scenarios
 wait 4200
 tap SEQ
 wait 300

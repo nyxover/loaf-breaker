@@ -5,11 +5,11 @@
 # tools/site_style.py (install, atelier); in Chromium: a LOAF BREAKER .fwsc chosen is taken (Install enabled), a zip
 # holding one too, another version (a TEST: the site's release is another number) too, another identity (m-bootloader's)
 # refused; the page is noindex and no other page links it.
-# Needs app/build/loaf-breaker.fwsc (./build.sh) and Playwright with its Chromium; without either it says so and passes.
+# Needs app/build/nyxoverbreaker.fwsc (./build.sh) and Playwright with its Chromium; without either it says so and passes.
 #   tests/atelier_page.sh
 set -e
 cd "$(dirname "$0")/.."
-PKG="$(ls app/build/loaf-breaker*.fwsc 2>/dev/null | head -1)"
+PKG="$(ls app/build/nyxoverbreaker*.fwsc 2>/dev/null | head -1)"
 if ! node -e "require('playwright')" 2>/dev/null || [ ! -f "${PKG:-/none}" ]; then
     echo "atelier_page: no Playwright or no $PKG here, skipped"
     exit 0
@@ -35,7 +35,7 @@ for k, v in (("RES", "data"), ("RES_JA", "data"), ("NAME", "LOAF BREAKER"), ("RE
 (site / "install" / "index.html").write_text(html.replace("/*LIB*/", lib).replace("/*META*/", meta).replace("/*APP*/", "null"), encoding="utf-8")
 with zipfile.ZipFile(out / "build.zip", "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("readme.txt", "an artifact")
-    z.write(pkg, "app/build/loaf-breaker-9.9.9-perso.fwsc")
+    z.write(pkg, "app/build/nyxoverbreaker-9.9.9-perso.fwsc")
 P
 cp -r app/site/img "$S/img"
 python3 tools/site_style.py "$S" > /dev/null

@@ -2,7 +2,7 @@
 # 5 tours de potard"): KICK › DIST › PRE L: its FREQ from 20 Hz to 12 kHz (the band's semitones -24 .. 86 from 80 Hz),
 # K4 RESET: four detents right say how many more, the fifth puts the band back (0 dB, 80 Hz, its Q); a detent left
 # starts the count again.
-#   app/build/host/loaf-breaker_host tests/scenarios/prereset.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/prereset.txt app/build/scenarios
 wait 4200
 tap EDIT
 wait 300

@@ -2,7 +2,7 @@
 # white key 8: LOAF LORDS fall from the top, bounce once on the screen's bottom, then fall through it. SCREEN SET's
 # AMOUNT the steady rain, ON A KICK a loaf a kick, AT THE DROP a burst. The page's card, the rain over HOME playing,
 # then off: none left.
-#   app/build/host/loaf-breaker_host tests/scenarios/loafrain.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/loafrain.txt app/build/scenarios
 wait 4200
 tap PLAY
 wait 300

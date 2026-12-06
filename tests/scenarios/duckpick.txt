@@ -2,7 +2,7 @@
 # (MASTER's K3) pushes down at each kick: BREAK (the break and its throws), PERC (the snare, hat, clap alone, the
 # break left as it is), BOTH. The same setting as DYNAMICS' K4 and the knob function DUCK's K4. An older save's BOTH
 # (stored 1) stays BOTH.
-#   app/build/host/loaf-breaker_host tests/scenarios/duckpick.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/duckpick.txt app/build/scenarios
 wait 4200
 tap LFO
 wait 200

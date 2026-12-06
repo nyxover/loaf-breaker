@@ -4,7 +4,7 @@
 # to SNARE ROLL, no gap; then 3 s where RESET's knobs do nothing (a turn there: lost), DONE shown. KNOB: K1 given T+
 # TAIL (EDIT KICK KNOBS, K1 SET, PRESETS), then RESET KNOB (K4, K2 five clicks, GLO): K1 DUCK again. Five clicks left
 # without GLO: nothing reset.
-#   app/build/host/loaf-breaker_host tests/scenarios/reset.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/reset.txt app/build/scenarios
 wait 4200
 tap ENV
 wait 100

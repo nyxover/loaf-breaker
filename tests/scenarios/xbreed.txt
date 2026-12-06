@@ -2,7 +2,7 @@
 # snare quand c'en est un, pour faire comme du crossbreed et garder bien la tail du kick"): MIX › CROSS, K1 AMOUNT
 # (OFF, 5-100 %), K2 LENGTH, K3 RETURN (2 ms .. 200 ms), K4 ON SNARE / SN+GHOST / ANY HIT: a kick that falls with a
 # break slice of that kind has its attack lowered, its tail as it was. Kept with SAVE.
-#   app/build/host/loaf-breaker_host tests/scenarios/xbreed.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/xbreed.txt app/build/scenarios
 wait 4200
 # the kick on steps 1, 5, 9, 13 of its lane's four bars (as kickx2.txt): the break's snares on 5 and 13
 tap SEQ

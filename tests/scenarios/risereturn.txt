@@ -1,7 +1,7 @@
 # LOAF BREAKER (0.9.95, FLEXOR: "quand j'utilise le rise et que je le relâche je veux un fondu paramétrable sur le
 # retour, enlève le latch de rise et remplace le par un sweep dans l'autre sens"): RISE never latches; its K4 is RETURN
 # (CUT, 1/16, 1/8 (1 Dec 2026), 1/4 BAR .. 2 BARS), the sweep back down once let go. On the ARP page and on an ARP key set to RISE.
-#   app/build/host/loaf-breaker_host tests/scenarios/risereturn.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/risereturn.txt app/build/scenarios
 wait 4200
 tap ARP
 wait 300

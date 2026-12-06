@@ -6,7 +6,7 @@
 # The header names the last turned of the break and the kick. The drop's kick goes in ahead (FLEXOR: "le premier kick du
 # drop, ce sera quand même le kick du build ... gagner un peu d'avance"), in the GAP or the build's last 16th: dkat, the
 # kick as the drop came, is already it.
-#   app/build/host/loaf-breaker_host tests/scenarios/dropkpick.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/dropkpick.txt app/build/scenarios
 wait 4200
 expect kslot 3
 tap PLAY

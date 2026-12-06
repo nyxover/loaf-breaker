@@ -2,7 +2,7 @@
 # ... pas de menu diving"): ARP › ASSIGN, its fourth tab: the four knobs on the left, on the right every function by
 # family (DIST, SHAPE, PRE EQ, XSUB, HOME: GATE, BRK FLT, DRUM FLT); K1-K4 that knob a function on, ALGORITHM a family on, PRESETS the styles;
 # SEL + K1 then turns the function picked here (KICK › MORE › K1-K4 SET kept as it is).
-#   app/build/host/loaf-breaker_host tests/scenarios/arpassign.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/arpassign.txt app/build/scenarios
 wait 4200
 tap ARP
 wait 150

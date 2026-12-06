@@ -2,7 +2,7 @@
 # time"; "un onglet motion setting"; "une touche noire motion on off"): ARP › M SET (MOTION SETTINGS). K1 LENGTH M1>M4:
 # one REC pass of 256 steps writes M1, M2, M3, M4 in turn, at the engine's own count; LATCH writes every step once a knob
 # is touched; COPY M1 > M3 (five detents right); MOT (a black key) stops them playing, what they hold kept.
-#   app/build/host/loaf-breaker_host tests/scenarios/mset.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/mset.txt app/build/scenarios
 wait 4200
 layout_0961   # (written as CUSTOM on the 0.9.61-0.9.77 layout)
 tap ARP

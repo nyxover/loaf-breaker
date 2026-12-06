@@ -3,7 +3,7 @@
 # and SUB SPLIT too since 29 Nov 2026, FLEXOR: as SEL + ARP's paste).
 # Then ENV TRACKS, track 2: P1, P2 (K2); the second item KICK 7 (ALGORITHM back to it, K1); PLAY: KICK 5
 # for P1, KICK 7 as P2 comes in.
-#   app/build/host/loaf-breaker_host tests/scenarios/kickcopy.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/kickcopy.txt app/build/scenarios
 wait 4200
 tap EDIT
 wait 300

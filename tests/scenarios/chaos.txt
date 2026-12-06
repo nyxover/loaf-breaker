@@ -2,7 +2,7 @@
 # HOME › CHAOS, HOME's last tab (EXPERT: PERFORM, GENERATOR, SPLIT, CHAOS). The Slice Map heard on the break playing
 # (kicks, snares, hats), then K1 CHAOS, K2 MATH (OFF 3 5 7 11 13), K3 ROLLS, K4 SEED; SAVE keeps them through a
 # restart; BEGINNER: PERFORM, GENERATOR, CHAOS.
-#   app/build/host/loaf-breaker_host tests/scenarios/chaos.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/chaos.txt app/build/scenarios
 wait 4200
 expect rkick >0
 expect rsnare >0

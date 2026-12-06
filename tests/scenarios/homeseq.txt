@@ -3,7 +3,7 @@
 # picture (app/site/img/home_seq.png): SEQ, FULL, a hardcore beat over two bars: the kick on every beat, the snare on
 # 2 and 4, the hat on the off-beats (a 16th more before the turn), the clap on bar 1's last beat and bar 2's 2, 4 and
 # its last 8th.
-#   app/build/host/loaf-breaker_host tests/scenarios/homeseq.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/homeseq.txt app/build/scenarios
 wait 4200
 tap SEQ
 wait 300

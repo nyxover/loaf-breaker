@@ -3,7 +3,7 @@
 # on past 13 to SHIFT 3 5 7; HOME again CHAOS+ (K1 EVOLVE, K2 TARGET, K3 WHERE, K4 COLOR; PRESETS five detents right:
 # PRINT, the chaos written into the pattern's break steps, CHAOS off); the CHS key held: K1 LATCH (OFF: CHAOS while
 # held), K2 SEED, over SEL + K1-K4. SAVE keeps CHAOS+ through a restart (set2).
-#   app/build/host/loaf-breaker_host tests/scenarios/chaosplus.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/chaosplus.txt app/build/scenarios
 wait 4200
 tap HOME
 wait 150

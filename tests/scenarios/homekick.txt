@@ -1,6 +1,6 @@
 # LOAF BREAKER (0.9.26, FLEXOR): on HOME, SEL + PRESETS the kick (KICK 1-20), PRESETS alone the pattern; elsewhere SEL +
 # PRESETS stays the pattern.
-#   app/build/host/loaf-breaker_host tests/scenarios/homekick.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/homekick.txt app/build/scenarios
 wait 4200
 expect page 0
 expect kslot 3

@@ -60,7 +60,7 @@ expect brk 2
 sysex F0 7D 43 48 0E F7
 wait 100
 S
-app/build/host/loaf-breaker_host "$O/order.txt" app/build/scenarios > "$O/run.log" 2>&1 || { grep -E "FAIL|host:" "$O/run.log"; exit 1; }
+app/build/host/nyxoverbreaker_host "$O/order.txt" app/build/scenarios > "$O/run.log" 2>&1 || { grep -E "FAIL|host:" "$O/run.log"; exit 1; }
 python3 - "$O/out.syx" <<'P'
 import sys
 raw = open(sys.argv[1], "rb").read()

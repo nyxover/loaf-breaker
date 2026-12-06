@@ -4,7 +4,7 @@
 # LAB (METAL, FILTER, CRACK, MOVE, GATE, MAKE) and the CLAP LAB (BURSTS, BAND, CRACK, BODY, GATE, MAKE), each the memory
 # playing's (set2.hlab / clab), all 0 the drum as it always sounded; SELECT past a sound's last tab the next sound's
 # first (KICK SNARE HAT CLAP round), before its first the one before's last.
-#   app/build/host/loaf-breaker_host tests/scenarios/hatlab.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/hatlab.txt app/build/scenarios
 wait 4200
 press SEL
 tap EDIT

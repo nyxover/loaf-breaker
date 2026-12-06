@@ -4,7 +4,7 @@
 # layers' levels: SUB, PUNCH, GRIT, CLICK); EDIT again and ALGORITHM go round them; SUB DRIVE OFF at the
 # left; the header KICK SN HH CP, SELECT going round them (0.230); LFO: LEVELS and SENDS only. EXPERT (right): the whole
 # menu again, from OUT.
-#   app/build/host/loaf-breaker_host tests/scenarios/novice.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/novice.txt app/build/scenarios
 wait 4200
 tap GLO
 wait 150

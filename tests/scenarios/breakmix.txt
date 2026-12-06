@@ -4,7 +4,7 @@
 # de k4 ... tu peux enlever le break mix des FX"): MIX › BRK MIX, K1 KICK, K2 SNARE, K3 HAT (0 dB in the middle, OFF at
 # the bottom, +12 dB at the top), K4 ACTIVE OFF / WITH KICK / NO KICK / ALWAYS; the break's slices by their role. The
 # BMX key: a press OFF or back, held its four.
-#   app/build/host/loaf-breaker_host tests/scenarios/breakmix.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/breakmix.txt app/build/scenarios
 wait 4200
 tap LFO
 wait 300

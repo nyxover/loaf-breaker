@@ -2,7 +2,7 @@
 # système de fabrication de snares"): the snare's page goes on past SPACE with its LAB: CRACK, BODY, NOISE, CLAP,
 # CLAP +, GATE, MAKE (ALGORITHM); each the memory playing's (set2.slab), all 0 the snare as it always sounded; a
 # PRESET turns it off; MAKE a STYLE's snare, turned left the one before.
-#   app/build/host/loaf-breaker_host tests/scenarios/snarelab.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/snarelab.txt app/build/scenarios
 wait 4200
 press SEL
 tap EDIT

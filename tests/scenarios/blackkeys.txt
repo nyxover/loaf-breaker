@@ -1,7 +1,7 @@
 # LOAF BREAKER (11 Nov 2026): ARP's tabs, ARP EFFECTS, BLACK KEYS (EXPERT; MORE gone for now, 0.259). BLACK KEYS: K1 the preset (CHOPPAH,
 # FLEXOR LAYOUT, CUSTOM), K2 the key (or a black key pressed: it picks itself), K3 its effect (a preset: a CUSTOM copy
 # first). CHOPPAH's FREEZE and DUB back on its keys. (The simulator starts on FLEXOR LAYOUT; an FM-1 on CHOPPAH.)
-#   app/build/host/loaf-breaker_host tests/scenarios/blackkeys.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/blackkeys.txt app/build/scenarios
 wait 4200
 expect bk_pre 1
 tap ARP

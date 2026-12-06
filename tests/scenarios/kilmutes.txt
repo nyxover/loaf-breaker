@@ -1,7 +1,7 @@
 # LOAF BREAKER (0.9.85, FLEXOR, from issue #5: "mute the entire drum section"): KIL's K2 MUTES, while it is held: KICKS
 # (as before: the sequencer's kicks), DRUMS (the snare, the hat, the clap), ALL; with its LATCH (K1), a press each.
 # The kick on 1, 5, 9, 13 of its four bars, the snare on 5 and 13 of two (SEQ).
-#   app/build/host/loaf-breaker_host tests/scenarios/kilmutes.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/kilmutes.txt app/build/scenarios
 wait 4200
 tap SEQ
 wait 200

@@ -2,7 +2,7 @@
 # HOME, HOME again): K1 SPLIT on, K2 break B, K3 / K4 the bar of each. Bar 1 is a bar of break A (keys 1-8), bar 2 a bar
 # of break B (keys 9-16) in A's tempo: a key plays its slices, the loop always A + B (0.9.73: no half latched); a key of
 # each half held plays both, layered; ALGORITHM changes break A.
-#   app/build/host/loaf-breaker_host tests/scenarios/split.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/split.txt app/build/scenarios
 wait 4200
 tap HOME
 wait 150

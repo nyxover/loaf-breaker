@@ -1,6 +1,6 @@
 # LOAF BREAKER TEST: the test firmware's new things. The start-up glitch; ARP: the OVERLAY page (0.244; FILL gone); the kick's BASS part (GLIDE,
 # REV BASS); MAGIC MBC on the chain (MB OTT, gone in 0.229, was here); BUILD's PRESETS (TEMPO RISE until 29 Nov 2026, BUILD KICK since); GLO MORE's CRT; a track playing: its progress and DROP IN.
-#   app/build/host/loaf-breaker_host tests/scenarios/loaftest.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/loaftest.txt app/build/scenarios
 wait 250
 shot x_glitch.png
 wait 4000

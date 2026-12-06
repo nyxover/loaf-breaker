@@ -5,7 +5,7 @@
 # FM-1's, and the loop's place against the ticks is what is checked. Its frames give a steady offset that grows with
 # the ticks' rate (FOLLOW alone: about 0.45 of a 16th at a tick every 29 ms, 0.9 at 15 ms; X2 and /2 the same at the
 # same rate); a wrong ratio is never steady (X2's clock on FOLLOW: 3.2 16ths off, the loop thrown back each 8th).
-#   app/build/host/loaf-breaker_host tests/scenarios/clockx2.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/clockx2.txt app/build/scenarios
 wait 4200
 tap HOME
 wait 300

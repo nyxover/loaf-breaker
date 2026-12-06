@@ -3,7 +3,7 @@
 # REC dans la section ARP ... rec + K1 jusqu'à K4 avec une page d'assignation ... seulement si le mode rec est sur
 # black keys"): ARP › SEL BLK K4 REC MODE CLASSIC / BLACK KEYS; BLACK KEYS: the tabs REC BLK and REC ASN after SEL BLK,
 # REC held or locked (REC x2) a second SEL: the black keys' REC functions, REC + K1-K4's; REC alone nothing.
-#   app/build/host/loaf-breaker_host tests/scenarios/reclayer.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/reclayer.txt app/build/scenarios
 wait 4200
 tap ARP
 wait 300

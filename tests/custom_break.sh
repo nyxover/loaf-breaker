@@ -116,7 +116,7 @@ S
 } > "$O/custom.txt"
 sed -i "s|^sysex_out\$|sysex_log $PWD/$O/out.syx\nsysex_out|" "$O/custom.txt"
 rm -f "$O/out.syx"
-app/build/host/loaf-breaker_host "$O/custom.txt" app/build/scenarios > "$O/run.log" 2>&1 || { grep -E "FAIL|host:" "$O/run.log"; exit 1; }
+app/build/host/nyxoverbreaker_host "$O/custom.txt" app/build/scenarios > "$O/run.log" 2>&1 || { grep -E "FAIL|host:" "$O/run.log"; exit 1; }
 grep -E "FAIL|host:" "$O/run.log" || true
 python3 - "$O/out.syx" "$O/bank.bin" "$O/bank1.bin" <<'P'
 import sys

@@ -2,7 +2,7 @@
 # forcément la représentation visuelle grise du roll ... la même vue du roll mais avec une waveform custom"): SYSTEM ›
 # SCREEN FX K3 ROLL VIEW: ROLL (the grey picture, as ever), COLOR (the same in WAVE TYPE's colours), WAVE (no picture:
 # HOME as it was, the knobs still the roll's). Key 1 is R8 (FLEXOR LAYOUT).
-#   app/build/host/loaf-breaker_host tests/scenarios/rollview.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/rollview.txt app/build/scenarios
 wait 4200
 tap PLAY
 wait 600

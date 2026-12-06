@@ -23,7 +23,7 @@ rmSync(logs, { recursive: true, force: true });   // (the cycles' files of a run
 mkdirSync(logs, { recursive: true });
 const fifo = join(logs, "scenario.fifo");          // (a named pipe: Node's own stdin pipe is a socket, no file to open)
 if (!existsSync(fifo)) execFileSync("mkfifo", [fifo]);
-const host = spawn("app/build/host/loaf-breaker_host", [fifo, out], { stdio: ["ignore", "pipe", "inherit"] });
+const host = spawn("app/build/host/nyxoverbreaker_host", [fifo, out], { stdio: ["ignore", "pipe", "inherit"] });
 const toSim = createWriteStream(fifo);
 let said = "";
 host.stdout.on("data", (d) => { said += d; });

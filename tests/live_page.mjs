@@ -16,7 +16,7 @@ let fails = 0;
 const check = (ok, what) => { console.log((ok ? "  ok " : "FAIL ") + what); if (!ok) fails++; };
 
 // the simulator, as an FM-1 at the other end of the cable
-const host = spawn("app/build/host/loaf-breaker_host", ["--serve", out], { stdio: ["pipe", "pipe", "inherit"] });
+const host = spawn("app/build/host/nyxoverbreaker_host", ["--serve", out], { stdio: ["pipe", "pipe", "inherit"] });
 let buf = "", waiting = null;
 host.stdout.on("data", (d) => { buf += d; pump(); });
 function pump() {

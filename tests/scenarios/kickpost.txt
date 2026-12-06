@@ -2,7 +2,7 @@
 # basique, en les séparant bien"): KICK › DIST's HARMONICS, DRIVE ENV, WRECK, MB DRIVE; KICK › EQ: PRE L M H, then the
 # KICK EQ's EQ L M H (K1 DB, K2 FREQ, K3 Q, K4 LEVEL); each kick its own (another kick: none, back: kept); SAVE, a
 # restart: kept.
-#   app/build/host/loaf-breaker_host tests/scenarios/kickpost.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/kickpost.txt app/build/scenarios
 wait 4200
 tap EDIT
 wait 300

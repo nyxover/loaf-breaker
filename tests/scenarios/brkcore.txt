@@ -2,7 +2,7 @@
 # (the code's BRKCORE), the CHAOS page's third part: K1 MOVE (eight, at a bar's end), K2 EVERY (BY KEY, 1-16 BARS,
 # RANDOM; the SHR black key fires it). Its schemes are POLY's presets since 1 Dec 2026 (FLEXOR: "que la fonction schemes
 # soit retirée et adaptée au séquenceur plutôt qu'il y ait deux schemes"). bcmove: K1; bcmv: a move playing.
-#   app/build/host/loaf-breaker_host tests/scenarios/brkcore.txt app/build/scenarios
+#   app/build/host/nyxoverbreaker_host tests/scenarios/brkcore.txt app/build/scenarios
 wait 4200
 tap HOME
 wait 150
