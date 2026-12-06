@@ -1,12 +1,12 @@
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: light)" srcset="docs/img/banner-light.png">
-<img src="docs/img/banner.png" alt="LOAF BREAKER" width="340">
+<img src="docs/img/banner.png" alt="NyxOverBreaker" width="340">
 </picture>
 </p>
 
-<h1 align="center">LOAF BREAKER</h1>
-<p align="center"><b>A hardcore kick synthesizer powerhouse and a breakbeat chopper for the M-VAVE FM-1.</b><br>HARDCORE - GABBER - BREAKCORE - TERROR - SPEEDCORE</p>
+<h1 align="center">NyxOverBreaker</h1>
+<p align="center"><b>NyxOverBreaker, my personal modified version of LOAF BREAKER: a hardcore kick synthesizer powerhouse and a breakbeat chopper for the M-VAVE FM-1.</b><br>HARDCORE - GABBER - BREAKCORE - TERROR - SPEEDCORE</p>
 
 <p align="center">
 <a href="https://flexor-r.github.io/loaf-breaker/"><b>Site</b></a> ·
@@ -24,7 +24,7 @@
 <a href="https://flexor-r.github.io/loaf-breaker/manual/#start-in-five-minutes"><b>Start in five minutes</b></a>
 </p>
 
-> **A work in progress, on purpose.** LOAF BREAKER changes all the time: new versions come out often, and each can
+> **A work in progress, on purpose.** NyxOverBreaker changes all the time: new versions come out often, and each can
 > move things. The built-in breaks are not final: they will be swapped for better ones as they are sampled (the breaks
 > you send from the site's Breaks page stay yours). Pages of the firmware and of the site may still change their layout
 > or their look, and some sections will be redesigned. The aim is a machine that is quick to play live, easy to find
@@ -34,84 +34,6 @@
 > (NyxOverBreaker), with my own kicks (the ones marked **(NYX)** in the KICK menu: E-HOUSE, ELECTRO, FRENCH and
 > CHIPTUNE, plus the clean-tail fix), and my intro picture. It is not an upstream release: do not report issues
 > against FLEXOR's repository.
-
-LOAF BREAKER is FLEXOR's firmware for the [M-VAVE FM-1](https://www.m-vave.com/), built on
-**[CHOPPAH](https://github.com/profikid/fm1-break-choppah)**, Laurens Profittlich's Amen chopper. It keeps CHOPPAH's
-heart (a break cut into sixteen slices on the white keys, effect pads on the black keys, a generator, a master effects
-chain, patterns: 64 of them here) and drives it into hardcore and breakcore:
-
-- **The kick first.** A whole menu by its anatomy (ATTACK, BODY, TAIL, DIST, EQ, FX1, FX2), eleven built-in kicks
-  (909 to TERROR, SPINE and DOOMCORE), twenty memories of your own. Four layers (SUB, PUNCH, GRIT, CLICK) and a TOK
-  attack, a synth (pitch drop, hold, rumble, tune), a CLEAN tail with its NOTE, CURVE, END and tail modes, STACK
-  (another kick's attack on this one's tail).
-- **Distortion you shape.** DISTO, SCREAM and DISTO +, then **WRECK** (DECIMATE, BITS, SUB OCT, RING, STAGES, BIAS,
-  TAPE, DIODE), **HARMONICS** into the drive, a **DRIVE ENV** (a dirty attack and a clean tail, or the other way),
-  **MB DRIVE** (low, mid and high driven each on its own) and the **SUB SPLIT** (the lows kept clean under the dirt).
-- **Two EQs.** The **PRE EQ** before the distortion (three bands anywhere from 20 Hz to 12 kHz) and the **KICK EQ**
-  after it, a tab a band, each drawn in frequency.
-- **The break, alive.** **BRK SEQ**, a sequencer of the break's own kicks, snares and hats with 16 patterns and
-  built-in ones (AMEN, JUNGLE, GABBER, AMEN CUT, SNARE SPRAY ...); **CHAOS** and **CHAOS+** (the break scrambled by role,
-  the same every loop), **SHRED** (breakcore moves), **SPLIT** (two breaks in one loop), a step-by-step break on SEQ.
-- **Drums that hit.** Snare, hat and clap from a 909 kit, DnB and crossbreed presets, the hat closed or open on each
-  step; a **SNARE LAB**, **HAT LAB** and **CLAP LAB** to make your own; your own samples from the site.
-- **A sequencer for live.** Every drum over 16, 32 or 64 steps, per step NOTE, HITS, COND and NUDGE; the BAR and LANE
-  views; patterns that change at the end of the one playing; **MOTION** (eight knob recordings over the pattern).
-- **Tracks and drops.** Patterns in order, a radio-style PLAY, builds that don't sound alike, eight DROP memories, the
-  kick, break and BRK SEQ pattern of the drop picked during the build.
-- **Black keys your way.** Rolls, gate, freeze, filter throws, vinyl break, ARP's sixteen effects, kills and switches
-  (KIL, KDR, PEQ, XSB, CHS ...), on three layers (alone, SEL +, REC +), all assignable.
-- **A screen that moves.** The mix scrolling as a CDJ in rekordbox colours, the slices' roles, screen effects (CRT,
-  VHS, GRAIN, STROBE, a rain of LOAF LORDs), 24 skins, lights pulsing on the tempo.
-- **And around it.** MIDI clock in and out over USB and TRS (it keeps to the beat even without a Start), a tap tempo,
-  the **[LOAF BREAKER VST](https://flexor-r.github.io/loaf-breaker/vst/)** (the same firmware on your computer, the
-  FM-1 as its controller, a backup between them), the site's Studio, Live remote, Breaks and Import pages.
-
-Built on [fm1-base](https://github.com/charlesvestal/fm1-base) (MPL-2.0). No Bluetooth: MIDI over USB and the TRS jack.
-
-![LOAF BREAKER's screens: the splash, the start screen, playing (the CDJ view), the slices with their roles, the KICK menu's RGB view, SYSTEM › MIDI's tap tempo](docs/img/screens.png)
-
-**The kick**: the built-in kicks, HARMONICS, WRECK, MB DRIVE, the SUB SPLIT, the PRE EQ, the KICK EQ, DRIVE ENV.
-
-![The kick: PRESET, HARMONICS, WRECK, MB DRIVE, SUB SPLIT, the PRE EQ, the KICK EQ, DRIVE ENV](docs/img/kick.png)
-
-**The break**: BRK SEQ, CHAOS, CHAOS+, SHRED, SPLIT, the step-by-step break.
-
-![The break: BRK SEQ playing, CHAOS, CHAOS+, SHRED, SPLIT, SEQ › STEP](docs/img/break.png)
-
-**Drums and the sequencer**: the BAR and LANE views, every drum over 64 steps, the hat open, the SNARE LAB, a drum
-large, a step's settings.
-
-![Drums and the sequencer: SEQ's BAR and LANE views, 64 steps, an open hat, the SNARE LAB's MAKE and CLAP, the clap large, a step's HITS](docs/img/drums.png)
-
-**Pads**: a roll, the gate, freeze, a filter throw, the ARP key, kick triplets, a roll with its slice in colour.
-
-![Holding a pad shows its effect and puts its settings on K1-K4: roll, gate, freeze, filter throw, the ARP key's overlay, kick triplets, ROLL VIEW COLOR](docs/img/pads.png)
-
-**Live**: TRACKS, PLAY, a build, a break picked for the drop, the MASTER, the filters.
-
-![Live: TRACKS, PLAY (the radio), a build before the drop, AT THE DROP, the MASTER (COMP, DUCK, MAX OUT), MIX › FILTERS](docs/img/live.png)
-
-**Menus**: the black keys' layout, SEL BLACK, ARP › ASSIGN, MOTION, M SET, DISPLAY, LIGHTS, LOAF LORD's rain.
-
-![Menus: ARP › BLACK, SEL BLACK, ASSIGN, MOTION, M SET, SYSTEM › DISPLAY, SYSTEM › LIGHTS, the LOAF LORD rain](docs/img/menus.png)
-
-**The VST**: the same firmware on your computer, a real sequencer and every menu as cards ([more](https://flexor-r.github.io/loaf-breaker/vst/)).
-
-![The LOAF BREAKER VST: the sequencer, four bars of every drum over the break](docs/img/vst_sequencer.jpg)
-
-![The LOAF BREAKER VST: the kick's EQ tab, the PRE EQ and the KICK EQ drawn in frequency](docs/img/vst_kick_eq.jpg)
-
-- **The manual**: [online](https://flexor-r.github.io/loaf-breaker/manual/), or [app/docs/MANUAL.md](app/docs/MANUAL.md)
-- **Download the firmware**: [releases](../../releases) (`loaf-breaker-A.B.C.fwsc`, e.g. `loaf-breaker-0.9.112.fwsc`), each release also carries
-  the site (emulator, installer, manual) as `loaf-breaker-site-A.B.C.zip`.
-- **Install**: fm1-base's web installer (Chrome or Edge, the FM-1 plugged in), or
-  `python3 base/tools/fm1_install.py loaf-breaker-A.B.C.fwsc`
-
-Installing is at your own risk; the installer can put M-VAVE's own firmware back, and an FM-1 that fails to start
-twice comes up in a safe mode the installer can still reach. If your FM-1 runs M-VAVE's FM1 Open firmware, restore
-M-VAVE's original firmware first ([docs/FLASHING.md](docs/FLASHING.md)).
-
-**Status: 0.9.x beta, on its way to 1.0.** Every push to the `loaf` branch is a release (`loaf-vA.B.C`). LOAF BREAKER has no Bluetooth.
 
 ## Testing NyxOverBreaker
 
