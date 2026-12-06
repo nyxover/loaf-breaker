@@ -74,7 +74,7 @@ typedef struct {
                                           * begins as the eight in order, its PRESET stored: kmem_extra) */
 extern const char *const KICK_PRESET_NAME[KICK_PRESETS];
 /* PRESET's round (K1, OUT K4) and the kick memories' first eleven, by table index: 909, 909 DRIVE, TECHNO, EARLY HC,
- * ROTTERDAM, INDUSTRIAL, TERROR, SPINE, GABBER, MILLENNIUM, DOOMCORE (0.9.39, FLEXOR) */
+ * ROTTERDAM, ELECTRO, TERROR, SPINE, GABBER, FRENCH, CHIPTUNE (0.9.39, FLEXOR) */
 extern const uint8_t KICK_PRESET_ORD[KICK_PRESETS_ON];
 void kick_preset(kick_t *k, uint32_t i);   /* the sound of a built-in kick (the volume kept) */
 void kick_defaults(kick_t *k);           /* ROTTERDAM, volume 0.8 */
