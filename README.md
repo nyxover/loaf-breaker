@@ -113,6 +113,23 @@ M-VAVE's original firmware first ([docs/FLASHING.md](docs/FLASHING.md)).
 
 **Status: 0.9.x beta, on its way to 1.0.** Every push to the `loaf` branch is a release (`loaf-vA.B.C`). LOAF BREAKER has no Bluetooth.
 
+## Testing NyxOverBreaker
+
+This is **NyxOverBreaker**, my personal, modified version of LOAF BREAKER: renamed, with my own kicks (the ones marked
+**(NYX)**: E-HOUSE, ELECTRO, FRENCH and CHIPTUNE) and my own intro picture.
+
+- **The fork**: the [`perso/genres`](https://github.com/nyxover/loaf-breaker/tree/perso/genres) branch of the
+  [nyxover/loaf-breaker](https://github.com/nyxover/loaf-breaker) repository.
+- **The emulator**: the web build (the local one at `app/build/emu/`, up at [127.0.0.1:8123/](http://127.0.0.1:8123/),
+  or the [site's emulator](https://flexor-r.github.io/loaf-breaker/emu/).
+- **The kicks to listen to**: E-HOUSE, ELECTRO, FRENCH and CHIPTUNE, from the KICK menu's PRESET section, K1 round:
+  E-HOUSE is one detent left of ROTTERDAM.
+
+![NyxOverBreaker's intro splash: the WitcherAlien2 picture with the NyxOverBreaker wordmark](art/nyxoverbreaker.png)
+
+**This is a personal build, not an upstream release**: issues go to the [fork](https://github.com/nyxover/loaf-breaker),
+not to FLEXOR's repository.
+
 ## Panel
 
 Each button is a domain, named on the screen: LIVE (HOME), SOUNDS (EDIT), PATTERN (SEQ), SONG (ENV), MIX (LFO), EFFECTS (FX),
